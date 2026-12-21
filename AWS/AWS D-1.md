@@ -77,6 +77,8 @@ For maintaining your cloud engineering portfolio.
 
 For learning Infrastructure as Code after understanding AWS fundamentals.
 
+![Amazon Web Services AWS Guide](https://images.openai.com/static-rsc-4/PGvcgX4zHWZcduDnUv6ZSsKplg2ZZvt3SL737P8TrfZ67q3t8h6Qi0QbUphIzs8HL8rAEozDA6BIp4hlTmNG7oaSk7N6XolyzvZHSkcJIkAi5hLyBWL9iJSMWmcIcjHKxmkhEdPtC8BQyZF-cHuU3kW2zT3xD1c_JLmonnNAMhgy1PChA4MnEYBXmTsNoIwj?purpose=fullsize)
+
 ## AWS account preparation and cost safety
 
 Create an AWS account using your own email address and enable MFA immediately.
@@ -1162,21 +1164,7 @@ These comparisons deserve special attention\:
 
 ---
 
-# 10. Certification readiness checklist
-
-You should not book the examination simply because you have completed 84 days.
-
-Use the following readiness standards.
-
-**Certification readiness tracker** (/)
-
-This is your local checklist for this conversation. It is a preparation aid, not an official AWS eligibility rule.
-
-A good readiness target is consistently 80–85% on fresh mock exams, strong understanding across all four domains and the ability to explain your decisions. Do not rely on a single high score.
-
----
-
-# 11. Fresher job preparation roadmap
+# 10. Fresher job preparation roadmap
 
 Passing SAA-C03 is a good milestone, but your career preparation should continue alongside certification study.
 
@@ -1591,35 +1579,5 @@ Before we move to Day 2, answer this question in your own words\:
 I will review your answer, correct any misunderstandings and evaluate your Day 1 knowledge.
 
 **We will move to Day 2 – IaaS, PaaS and SaaS – only after you confirm that you are ready.**
-
-![Amazon Web Services AWS Guide](https://images.openai.com/static-rsc-4/PGvcgX4zHWZcduDnUv6ZSsKplg2ZZvt3SL737P8TrfZ67q3t8h6Qi0QbUphIzs8HL8rAEozDA6BIp4hlTmNG7oaSk7N6XolyzvZHSkcJIkAi5hLyBWL9iJSMWmcIcjHKxmkhEdPtC8BQyZF-cHuU3kW2zT3xD1c_JLmonnNAMhgy1PChA4MnEYBXmTsNoIwj?purpose=fullsize)
-
-![Cloud Icons | AWS Management Console](https://images.openai.com/static-rsc-4/TsZDfEvNCp5Gj7VY5Oub4LFKfJ2L4BQCj5XABm5_tokAaRjFeRViKnYN1Qkl76pJE0nuysrhxxkjErss6jW1sdeWurnKEaqd8-tjcZXhP2Tvu9GlOydeo4U7vq4zBBDutF5ehwLPnioPjXIB3Q66PmpMMrj6p7sNb7RRRLpSmmsUrXZ2OaiHJTfMt62xcTt5?purpose=fullsize)
-
-![Cos'è Ubuntu e a cosa serve](https://images.openai.com/static-rsc-4/JrEkRr3hpWDXOZi-eMRwkBJ78GicDO6nqlBE7gqc0faevrvY5lNWfRycQxuh_t6LkB_Fwj6h9s3xdz4N492weCvFBYVLbVgsIadHETRyHEofI2XLLofrZv5H7oPX8E5S0g5P3GL3Sg7sotFk19yYBBRm14KK4apgL4_4rb7beujCmtMRYMq6xLK7wyHKyODY?purpose=fullsize)
-
-![Nate Herk | AI Automation - Data Science YouTube Channel | Developer Educators](https://images.openai.com/static-rsc-4/IfjYFGntzpb0DLnagP1j8t3IMDWLIZxKEBQCtgDiEuUo-4AmK3nfi6HJY-797n621HrmlniYlvWN_ei6lNmbC342XXKezbG_lNzez1dTfCfn95eDzO9qPIRXEdUCZlKIAZf3jhSKlwbDmFMkFTeU3qO1h6HHb21MVfQPIei4-BpWdWHBHMPEIU9vR5K3am92?purpose=fullsize)
-
-![Icon Github at Vectorified.com | Collection of Icon Github free for personal use](https://images.openai.com/static-rsc-4/DcZU2hxKj5onFS4i6AhZLREb9nqMr_-BobZ9zdrhh460QNiyfEL46d6fbBJRN8ly8lgSOtfLwJQSCGlnQkIXtp4p70mbDoo-eT7ADxdD4PWQ7lpan3LXEjdrGOlA3i3yIOMmGkUYd917-JSTX9Tu2xvFW9qzfSHsgqWeTyrlbDeflBUw1KHCVCw5rsdxJ6yi?purpose=fullsize)
-
-![Automate your Public Cloud deployments](https://images.openai.com/static-rsc-4/x5l5uJGakQe399lH4LKpeuNFJfnBFG281Z-ZWzmgFBW6QtlbDV9ZkRlBeHDYuE8GIJqkpq5QXk_lxrJQmblaS6Ne_Dy8wfKyFM7qFd2Kecgy_Du0RC-xP36-Y3LG_wF8-hShe5X3THHaEVmi10mxmgjPVLrC2NTRjXQEZf85qeUQntL6ZDkysx_e8xvUAtux?purpose=fullsize)
-
-![Tutorial 2: Lanzamiento de una instancia de EC2 de prueba y conexión a ella - Amazon Elastic Compute Cloud](https://images.openai.com/static-rsc-4/_r6G729TNBSoOGZ7TAxCCQZeWjCRviWSf86ZAeJhtjg4e5nPn7fuye0W9yYQfBH0Sd7BTAndXK4rZlzhTAPUXNW0fhBYg46eQ7guHJintJS9ARgiAZU35Jv5e42MpC-v5t0jEiU59DBNLztjsVCh_wVWF2IEglv7qhEobDPlDVxcKNTkin8Oi-qaIa_LXSJR?purpose=fullsize)
-
-![Day 9 — AWS S3 - DEV Community](https://images.openai.com/static-rsc-4/yaREwqEJsdq90qNIQdFhKrFQTAExjbcMF1W6p1nu6ERVaS8BjrLDw5xH3V1Irkvbikau3Mwve-_jAFOB9X5uY6pLlhVwwq9FXhZmnobnNutx0enziHa-HODsHStksrDhX9JiVCLdMq92xk83AvgFzgE4eRZiR2Fzdob_n0YqVLVtyCfeVTpG2JlErQdrYj-X?purpose=fullsize)
-
-![Deploying a Node.js Application on AWS EC2 with Nginx Reverse Proxy | by Ghondage Patik | Jan, 2026 | Medium](https://images.openai.com/static-rsc-4/Kx4vUGq1mnuwoICNzpOiRb1wMcZw5MC2DhZO6vp5C4fpzuHBzTEIbcXuEVR2njy0qvNWjtO2qUn46IESQ-yCgbgjsOyyfoIZ-n6q6RjuFwrYEEblkDx4PNOHnHMZElPrYBpXBDmQyfHqhv6EXAOfLmFJd2br1kV8s5_cLdXAh3_7d9EaL5pgpl0Eu2o5j6aa?purpose=fullsize)
-
-![AWS Networking Essentials](https://images.openai.com/static-rsc-4/tfBSNchHqaDKRU5vsgn4jFH9gOmXupzY35XefDq95SwgBnH0iLos2eUtDteHV2lxQHdvcd-3ue0z1g-ICuaOmYuXJM6gZ5DQ1lSWLht3Gl-oQy_Tur5cHAl1BtgqZUHe6ptgUOPPKg9S-WsE3Pi3lAceGn236ULmqL0Y9fi8bf-JQQBmyjMTKcUgBTW4aP9h?purpose=fullsize)
-
-![How-to Use Static Stability to Design a Resilient Architecture | Element7](https://images.openai.com/static-rsc-4/GyyiqQByNFmthbO3Brc64C4jTzj00dqcn4LAiZomkF1pQlDp_V8J_O-u5yiPx1gPGC7fskwXjFFuvLvYrj6z47Ov0KUV1y-WEL5inDunnZhyZryerN6rws-PkYyzD6CMTNMzrvAe3OaMZkncwOw-NLw7SzAfXrwag16twLk7G-wf1sVqGwfvR15urYOpAoaR?purpose=fullsize)
-
-![Deploying 3-Tier Web Architecture for GoGreen Insurance Company with AWS CDK | by Lock.S | Medium](https://images.openai.com/static-rsc-4/IlYjcGVFUlgngM0dVihUXVr5fn0xip-JESFMOR1R-Z0DwYYLPMggekDV6l9j5cUzaAvDtzFSK7PmlaMnkF_S8bdRtpkJmEzyiOJl7pGoP7ldIkqvkM70FYmf0ATYcdVGnCTjPxxwt3z-8KHeoW4T6o_a6W8z5AvAgrQP6kjmvnK1XAe26ETPNkJ76P-X5Qfr?purpose=fullsize)
-
-![How to Create a Highly Available 3-Tier Architecture | by Chanel | Nerd For Tech | Medium](https://images.openai.com/static-rsc-4/5wszxOQHfDdomJAR4WAFvmwFu1biPia0TT05lktU1eVz50ChWev6m4M230Va5dVD5NFZxl6n3WkVanYfXmthTNyPLOgsMclfXw81ibVhSFeqK9uNhkjgPvEeQT_MIuvmGTI4Xj8Qg1vG_ieG_1RFKdMEfQlKrT9lyGXUXlBap6_A90_yg-Fq7lM9fvEyWkwB?purpose=fullsize)
-
-![Classic 3-Tier Architecture on AWS – Scalable, Resilient, and Production-Ready | Remus Kalathil](https://images.openai.com/static-rsc-4/BpzyZRsX7g0btVxz17bnHr38gjEndO_LBKFnXzh-lKbcdFa5waAYZbg9-l9axLWkOM7940pHF6jrOaPqORqRhhHtNBPu-d82eWkjjyQoAxaM_KV4ClQemDLPfOvNsA4niBD_eYax0__06cH6tv_gRu2dr94Z_s2E6sppd23X4FjPM7cRgpqeDMJ8NV7xjUFf?purpose=fullsize)
-
-![How to Setup an Auto Scaling Group in Amazon Web Services | by Armond Holman | Medium](https://images.openai.com/static-rsc-4/5QhIHYlirsOQDRQmCX57qBDTxPDTqXVFjtWbkuXIGST9akw-911v5ZVzgQ-lmSUHdKIp46H8E9JKIKIbetXATZQD79LLUIYeFHZraOOl7BLIxgi-G3MYobhoTFOGE9EJclnvm7k_KrqvZRKa9Z6QdXkBAdnUaHpC0ecs-V9smdxgUMnu9mmjXE9pZWdvkExq?purpose=fullsize)
 
 ---
